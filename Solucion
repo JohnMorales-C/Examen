@@ -1,0 +1,24 @@
+import java.util.Scanner;
+public class Solucion {
+
+    public static void main(String[] args) {
+     
+        Scanner sc = new Scanner(System.in);  // Crear objeto Scanner para leer la entrada del usuario
+
+        System.out.print("Ingrese el primer número: "); // Pedir los números al usuario
+        int num1 = sc.nextInt();  // Ahora usamos int
+
+        System.out.print("Ingrese el segundo número: ");
+        int num2 = sc.nextInt();
+
+        if (num2 == 0 || num1 == 0) {
+            System.out.println("Error: No se puede dividir entre cero."); //si alguno de los numeros ingresados es 0 arrojara que no se puede dividir entre cero
+        } else if (num1/num2 == 0) {
+            System.out.println(num1 + " es múltiplo de " + num2); // Si el residuo de num1/num2 es 0, num1 es múltiplo de num2
+        } else if (num2/num1 == 0) {
+            System.out.println(num2 + " es múltiplo de " + num1); // Si el residuo de num2 ÷ num1 es 0, num2 es múltiplo de num1
+        } else {
+            System.out.println("Ninguno es múltiplo del otro."); // Si ninguna condición se cumple, no son múltiplos
+        }
+    }
+}
