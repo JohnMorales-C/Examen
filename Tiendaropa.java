@@ -10,7 +10,7 @@ public class Tiendaropa {
         double IVA_PORC = 0.19;
 
         do {
-            System.out.println("\n===== MENÚ DE COMPRAS =====");
+            System.out.println("\nMenu de productos");
             System.out.println("1. Camisetas  Valor: $25.000");
             System.out.println("2. Pantalones  Valor: $45.000");
             System.out.println("3. Chaquetas  Valor: $65.000");
@@ -53,7 +53,7 @@ public class Tiendaropa {
             iva = (subtotal - descuento) * IVA_PORC;
             total = (subtotal - descuento) + iva;
 
-            System.out.println("\n----- DETALLE DE COMPRA -----");
+            System.out.println("\nDetalle de la compra");
             System.out.println("Valor unitario: $" + valorUnitario);
             System.out.println("Cantidad: " + cantidad);
             System.out.println("Subtotal: $" + subtotal);
@@ -65,7 +65,7 @@ public class Tiendaropa {
 
         } while (opcion != 4);
 
-        System.out.println("\nTOTAL GENERAL DE LA COMPRA: $" + totalGeneral);
+        System.out.println("\nTotal general de la compra: $" + totalGeneral);
         sc.close();
     }
 }
